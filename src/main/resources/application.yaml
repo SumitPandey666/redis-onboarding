@@ -1,3 +1,22 @@
 spring:
   application:
     name: redis-api
+
+  # Database Configuration
+  datasource:
+    url: jdbc:mysql://localhost:3306/dev_db
+    username: root
+    password: Sum@#$123it
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  # JPA Configuration
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  # Redis Configuration
+  data:
+    redis:
+      host: localhost
+      port: 6379
